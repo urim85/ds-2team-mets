@@ -1,0 +1,18 @@
+# 자료는 올리지 않는다 (국민건강영양조사 이행서약상 재배포 금지, 공단 Kaggle 사본 라이선스 불명, 용량)
+data/*
+!data/README.md
+
+# Word가 문서를 열 때 만드는 잠금 파일
+~$*
+
+# 노트북·파이썬 부산물
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 운영체제
+.DS_Store
+Thumbs.db
+desktop.ini
