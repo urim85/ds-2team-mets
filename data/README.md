@@ -8,5 +8,9 @@
 | `nhis/nhis_{연도}.parquet` | 01 | 공단 건강검진 표본 2009-2020, 열 이름·코드를 맞춘 판 |
 | `nhanes/` | 01 | NHANES 원본 XPT와 주기별 합본 |
 | `knhanes_mets.parquet`, `nhanes_mets.parquet` | 01 | 대사증후군 분석용으로 정리한 표 |
-| `knhanes_eda.parquet` | 04 | 국민건강영양조사 탐색용 변수(84개) |
-| `nhis_year_summary.csv`, `quality_*.csv`, `prelim_*.csv` | 01, 02 | 연도별 요약과 품질 진단 결과 |
+| `knhanes_eda.parquet` | 04 | 국민건강영양조사 탐색용 변수(96개) |
+| `knhanes_analysis.parquet` | 04 | 19세 이상 비임신, 공복 8시간 이상, 5개 기준·복약 응답이 있는 15,557명과 파생 변수(134열) |
+| `nhis_year_summary.csv`, `quality_*.csv`, `prelim_*.csv` | 01, 02, 04 | 연도별 요약과 품질 진단 결과 |
+| `knhanes_split.csv` | 05 | ID별 학습·테스트 분할(70:30, 대사증후군 층화, 시드 42). 모델링도 이 분할을 쓴다 |
+| `knhanes_clusters.csv`, `cluster_profile.csv` | 05 | ID별 K-평균 군집 번호(K=4, 학습 70%로 맞춤)와 군집 프로필 |
+| `rq1_tests.csv`, `rq1_adjusted.csv` | 05 | RQ1 검정 결과와 나이·성별 보정 결과 |
