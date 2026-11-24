@@ -97,7 +97,7 @@
 | `02_품질진단_예비탐색.ipynb` | 결측·이상치·중복 진단(공단 2017 중심) |
 | `03_공단_EDA.ipynb` | 공단 2009-2020 탐색 |
 | `04_국민건강영양조사_EDA.ipynb` | 국민건강영양조사 2022-2024 탐색. `data/knhanes_eda.parquet`와 19세 이상 분석표 `data/knhanes_analysis.parquet`를 만든다 |
-| `05_탐색_가설검정_군집.ipynb` | 분석표로 EDA, RQ1 가설검정, RQ3 군집을 한다. 학습·테스트 분할(`data/knhanes_split.csv`)과 군집 번호를 저장한다. 04 다음에 실행 |
+| `05_탐색_가설검정_군집.ipynb` | 분석표로 EDA, RQ1 가설검정, RQ3 군집을 한다. 학습·테스트 분할과 군집 번호는 `data/modeling/`에, 결과 표는 `data/results/rq1/`·`rq3/`에 저장한다. 04 다음에 실행 |
 | `docs/` | 기획안과 작업 기록(`NOTES.md`) |
 | `figures/` | 노트북이 저장한 그림 |
 | `tools/build_proposal.py` | 참고용 기획안(`docs/팀번호_대사증후군위험예측_기획안.docx`)을 다시 만드는 스크립트. 템플릿은 저장소 밖(`../bodycomp_health/docs/`)에 있다 |
