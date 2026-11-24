@@ -5,6 +5,7 @@
 | 경로 | 만드는 곳 | 내용 |
 |---|---|---|
 | `knhanes/` | 직접 넣음 | 국민건강영양조사 2022-2024 기본DB zip과 풀어 둔 sas7bdat |
+| `knhanes/guide/` | 직접 넣음 | 국민건강영양조사 제9기(2022-2024) 원시자료 이용지침서 PDF(코드값 확인용, 노트북은 읽지 않음) |
 | `nhis/nhis_{연도}.parquet` | 01 | 공단 건강검진 표본 2009-2020, 열 이름·코드를 맞춘 판 |
 | `nhanes/` | 01 | NHANES 원본 XPT와 주기별 합본 |
 | `knhanes_mets.parquet`, `nhanes_mets.parquet` | 01 | 대사증후군 분석용으로 정리한 표 |
