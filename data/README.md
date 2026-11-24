@@ -14,3 +14,4 @@
 | `knhanes_split.csv` | 05 | ID별 학습·테스트 분할(70:30, 대사증후군 층화, 시드 42). 모델링도 이 분할을 쓴다 |
 | `knhanes_clusters.csv`, `cluster_profile.csv` | 05 | ID별 K-평균 군집 번호(K=4, 학습 70%로 맞춤)와 군집 프로필 |
 | `rq1_tests.csv`, `rq1_adjusted.csv` | 05 | RQ1 검정 결과와 나이·성별 보정 결과 |
+| `rq1_design.csv`, `rq1_design_adjusted.csv`, `rq3_design.csv` | 05 | 층·집락·가중치를 반영한 RQ1·RQ3 결과 |
