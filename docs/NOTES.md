@@ -209,6 +209,8 @@ docs/팀번호_대사증후군위험예측_기획안.docx. 템플릿(bodycomp_he
 
 ## 05 탐색·가설검정·군집 (2026-11-24)
 
+- ✅ 남두현이 공유한 data 폴더(2026-11-24)와 비교했다. 원자료 zip·sas7bdat, 공단·NHANES 파일, 01·02 출력은 바이트까지 같다. `knhanes_analysis.parquet`는 15,557행 × 134열의 값과 행 순서가 모두 같다(파일 바이트는 pyarrow 판이 달라 다름). 공유본의 `knhanes_eda.parquet`는 11-23 변수 추가 전의 84열 판이다. 겹치는 84열의 값은 같다. 04를 다시 실행하면 96열 판이 된다. 그래서 05 결과는 공유본으로도 같다.
+
 작업 브랜치 `eda-inference`는 남두현의 `knhanes-preprocessing`(2071c9b)에서 갈라졌다. 입력은 04가 만든 `data/knhanes_analysis.parquet`다. 로컬에서는 04의 0-12번 셀만 따로 실행해 이 파일을 만들었고, Colab 출력과 같았다(15,557명, 134열) ✅. 로컬 시험은 scratchpad 가상환경(pandas 2.2.2, scikit-learn 1.6.1, scipy 1.14.1, statsmodels 0.14.4, matplotlib 3.10.0)으로 했다. 시스템 파이썬은 pandas 3.0이라 Colab과 다르다.
 
 정한 것
