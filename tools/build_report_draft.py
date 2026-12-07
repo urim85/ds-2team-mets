@@ -2,6 +2,7 @@
 사용: python tools/build_report_draft.py
 주의: 다시 실행하면 Word에서 직접 고친 내용을 덮어쓴다. 팀원이 docx를 고치기 시작하면 이 스크립트는 쓰지 않는다(AGENTS.md 참고).
 본문에서 ⟦ ⟧로 감싼 부분은 노란 형광펜으로 표시된다(담당자가 채우거나 확인할 곳)."""
+raise SystemExit('2026-12-07부터 보고서는 Word로 고친 판이 기준이다. 이 스크립트는 실행하지 않는다(AGENTS.md).')
 import re
 import tempfile
 from pathlib import Path
